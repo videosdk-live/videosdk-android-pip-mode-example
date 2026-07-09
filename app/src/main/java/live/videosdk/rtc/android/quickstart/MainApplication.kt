@@ -5,6 +5,7 @@ import live.videosdk.rtc.android.VideoSDK
 
 class MainApplication : Application() {
     val sampleToken = "Your VideoSDK Token"
+    val sampleMeetingId = "Your Meeting Id"
 
     override fun onCreate() {
         super.onCreate()
